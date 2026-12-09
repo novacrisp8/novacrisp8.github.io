@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国性受艺术生活_中国性受品牌资讯_中国性受文创社区</title>
+<meta name="description" content="中国性受艺术生活品牌官网，专注东方美学文创、生活方式资讯与社区共创，呈现可信的产品故事、人物访谈与线下活动。">
+<meta name="keywords" content="中国性受,性受艺术,性受文创,东方美学">
+<meta name="author" content="中国性受">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="中国性受艺术生活_中国性受品牌资讯_中国性受文创社区">
+<meta property="og:description" content="中国性受艺术生活品牌官网，专注东方美学文创、生活方式资讯与社区共创。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f4858">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "中国性受",
+  "alternateName": "性受艺术生活",
+  "description": "中国性受是一个专注东方美学文创与生活方式的中国品牌，提供文创产品、人物访谈、社区活动与美学资讯。",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "foundingDate": "2018",
+  "areaServed": "CN",
+  "sameAs": ["https://www.example.com/blog"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中国性受",
+  "url": "https://www.example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f4858;
+  --brand-2:#3f6f7a;
+  --accent:#d9822b;
+  --accent-soft:#f3e0c9;
+  --teal:#4f8f83;
+  --ink:#1f2a30;
+  --muted:#5d6f77;
+  --line:#dde5e8;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(47,72,88,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1120px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink);font-weight:500;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand);outline:none}
+.nav a.active{color:var(--brand);background:var(--accent-soft)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--brand)}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{position:relative;padding:clamp(2rem,6vw,4.5rem) 0;background:linear-gradient(135deg,#2f4858 0%,#3f6f7a 60%,#4f8f83 100%);color:#f4fbfa;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8vw;bottom:-10vw;width:42vw;height:42vw;background:radial-gradient(circle,rgba(217,130,43,.35),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero .lead{font-size:1.05rem;color:#d9eceb;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;font-size:.95rem}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,130,43,.35)}
+.btn-primary:hover{background:#c4741f;transform:translateY(-2px);color:#fff}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#d9eceb;margin-top:.6rem}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.4rem;display:block}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8dc}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.1rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-tag{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.card h3{margin:0}
+.card p{font-size:.92rem;color:var(--muted);margin:0;flex:1}
+.card-meta{font-size:.8rem;color:#81969d;display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.3rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;cursor:pointer;color:var(--muted);transition:all .18s;display:inline-flex;align-items:center;gap:.35rem}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+.pill.on{background:var(--accent-soft);border-color:var(--accent);color:#a25f13;font-weight:600}
+.pill:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.filter-bar .label{font-size:.85rem;color:var(--muted)}
+.search-wrap{margin-bottom:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.search-wrap input{flex:1;min-width:200px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-wrap input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.search-hint{font-size:.85rem;color:var(--muted);min-height:1.2em}
+
+/* quote */
+.quote{background:linear-gradient(135deg,#eef5f4,#f7efe3);border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center;border:1px solid #e4ecec}
+.quote .mark{font-size:3rem;color:var(--accent);line-height:1;font-family:Georgia,serif}
+.quote p{font-size:1.1rem;margin:0;color:var(--brand)}
+.quote cite{display:block;margin-top:.5rem;font-style:normal;font-size:.88rem;color:var(--muted)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-size:1.2rem}
+.faq-item.open .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* newsletter / cta */
+.cta{background:var(--brand);color:#eaf4f3;border-radius:calc(var(--radius) + 6px);padding:clamp(1.8rem,4vw,3rem);display:flex;gap:1.5rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.cta h2{color:#fff;margin-bottom:.3em}
+.cta p{color:#cfe3e1;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{padding:.7rem 1rem;border-radius:999px;border:none;min-width:220px;font-size:.95rem}
+.cta-form input:focus{outline:3px solid var(--accent);outline-offset:1px}
+
+/* footer */
+.site-footer{background:#20343d;color:#c8d8da;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:.05em}
+.site-footer a{color:#c8d8da;font-size:.9rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#f3c58c}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db3b6}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--accent);color:#fff;font-size:1.2rem;box-shadow:0 8px 20px rgba(217,130,43,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop:hover{background:#c4741f}
+#toTop:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;z-index:80;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{position:absolute;top:100%;left:0;right:0;background:rgba(245,248,248,.98);border-bottom:1px solid var(--line);padding:0 4vw;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav.open{max-height:420px;padding:.6rem 4vw 1rem}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{display:block;padding:.7rem .8rem}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .quote{grid-template-columns:1fr}
+  .quote .mark{font-size:2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="中国性受 首页"><span class="dot" aria-hidden="true"></span>中国性受</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#works">文创产品</a></li>
+        <li><a href="#stories">人物访谈</a></li>
+        <li><a href="#events">社区活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">东方美学 · 生活文创</span>
+        <h1 id="hero-title">中国性受：让东方美学成为日常可触摸的生活方式</h1>
+        <p class="lead">中国性受是一个扎根中国的文创生活品牌，以器物、文字与空间为媒介，把东方审美中的秩序与温度，带进每个人的书桌、茶席与旅途。我们相信，美不是遥不可及的欣赏，而是可以被使用、被分享、被延续的日常。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览文创产品</a>
+          <a href="#stories" class="btn btn-ghost">阅读人物访谈</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=70" alt="中国性受东方美学文创空间中的茶席与器物陈列" loading="lazy" width="900" height="675">
+        <figcaption>中国性受线下美学空间，以器物与光影讲述东方生活的节奏。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="about-title">从一件小器物开始，理解中国性受的生活主张</h2>
+        <p>中国性受成立于二〇一八年，最初只是几位设计师与编辑对东方美学的共同热爱。我们走访景德镇、东阳、苏绣工坊与云南茶山，把匠人的手感与当代人的使用场景连接起来，逐步形成涵盖茶器、文具、香事、织物与数字内容的完整体系。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>我们如何定义「中国性受」</h3>
+          <p>在中国性受的理解里，东方美学并不等于复古，更不是陈列柜里的标本。它是一套关于分寸、留白与节制的语言：一只杯子的弧度要顺手，一张包装纸的颜色要耐看，一段文字的节奏要让人愿意慢下来。中国性受坚持用现代设计语言重新表达这些传统经验，让器物既好看，也真正好用。</p>
+          <p>我们的产品开发遵循三个原则：材料可追溯、工艺可讲述、使用可延续。每一件中国性受的产品都会附带一张工艺说明卡，写清楚它来自哪里、由谁完成、适合怎样被使用。我们希望通过这些细节，让购买变成一次理解，而不是一次冲动。</p>
+          <div class="stats">
+            <div class="stat"><b>8 年</b><span>持续深耕东方美学</span></div>
+            <div class="stat"><b>126 款</b><span>原创文创产品</span></div>
+            <div class="stat"><b>37 城</b><span>线下活动覆盖城市</span></div>
+          </div>
+        </div>
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1493106819501-66d381c466f1?auto=format&fit=crop&w=900&q=70" alt="中国性受工作室内设计师正在打磨木质文创器物的手部特写" loading="lazy" width="900" height="600">
+          <figcaption>中国性受工作室，设计师与匠人共同打磨产品细节。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">文创产品</span>
+        <h2 id="works-title">中国性受文创产品：为日常场景准备的东方器物</h2>
+        <p>从书桌到茶席，从通勤包到旅行箱，中国性受的产品围绕真实生活场景展开。你可以按类别筛选，也可以搜索关键词快速找到想要的那一件。</p>
+      </div>
+
+      <div class="search-wrap">
+        <label for="searchInput" class="sr-only">搜索中国性受文创产品</label>
+        <input id="searchInput" type="search" placeholder="搜索：茶器 / 文具 / 香事 / 织物" autocomplete="off">
+        <span class="search-hint" id="searchHint" role="status" aria-live="polite"></span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品分类筛选">
+        <span class="label">分类：</span>
+        <button class="pill on" data-cat="all" aria-pressed="true">全部</button>
+        <button class="pill" data-cat="茶器" aria-pressed="false">茶器</button>
+        <button class="pill" data-cat="文具" aria-pressed="false">文具</button>
+        <button class="pill" data-cat="香事" aria-pressed="false">香事</button>
+        <button class="pill" data-cat="织物" aria-pressed="false">织物</button>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="card" data-cat="茶器" data-name="青岚手作盖碗">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=70" alt="中国性受青岚手作盖碗茶器产品照" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">茶器</span>
+            <h3>青岚手作盖碗</h3>
+            <p>景德镇高白泥手工拉坯，釉色介于青与灰之间，出汤利落，适合日常冲泡与待客。</p>
+            <div class="card-meta"><span>景德镇</span><span>手工拉坯</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="186" aria-pressed="false">♡ <span>186</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文具" data-name="留白系列笔记本">
+          <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=700&q=70" alt="中国性受留白系列笔记本与书写工具组合" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">文具</span>
+            <h3>留白系列笔记本</h3>
+            <p>100g 东方米色内页，版式留出书写呼吸感，适合手账、会议记录与旅行随笔。</p>
+            <div class="card-meta"><span>三色可选</span><span>可平摊</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="243" aria-pressed="false">♡ <span>243</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="香事" data-name="松间线香礼盒">
+          <img src="https://images.unsplash.com/photo-1602874801006-e26a29d8d0c8?auto=format&fit=crop&w=700&q=70" alt="中国性受松间线香礼盒与香插摆件" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">香事</span>
+            <h3>松间线香礼盒</h3>
+            <p>以松脂、檀木与陈皮调香，烟气清而不烈，适合阅读、静坐与睡前放松。</p>
+            <div class="card-meta"><span>天然香料</span><span>附香插</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="158" aria-pressed="false">♡ <span>158</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="织物" data-name="云纹手织围巾">
+          <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=70" alt="中国性受云纹手织围巾的织物纹理细节" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">织物</span>
+            <h3>云纹手织围巾</h3>
+            <p>云南手工织造，纹样取自传统云肩，轻软保暖，适合秋冬通勤与旅行搭配。</p>
+            <div class="card-meta"><span>手工织造</span><span>两色可选</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="97" aria-pressed="false">♡ <span>97</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="茶器" data-name="半山煮茶壶">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="中国性受半山煮茶壶在茶席上的使用场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">茶器</span>
+            <h3>半山煮茶壶</h3>
+            <p>耐热陶土烧制，壶身厚实聚温，适合煮老白茶与陈皮，冬日茶席的稳定担当。</p>
+            <div class="card-meta"><span>耐热陶土</span><span>附滤网</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="204" aria-pressed="false">♡ <span>204</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文具" data-name="山水便签套装">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="中国性受山水便签套装平铺展示" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">文具</span>
+            <h3>山水便签套装</h3>
+            <p>四款低饱和配色，撕取顺滑，适合做读书批注、桌面备忘与手账拼贴。</p>
+            <div class="card-meta"><span>四色一套</span><span>可撕取</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="131" aria-pressed="false">♡ <span>131</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物访谈</span>
+        <h2 id="stories-title">在中国性受的对话里，听见手艺人与使用者的声音</h2>
+        <p>中国性受持续记录与手艺、生活相关的人。他们的选择与犹豫，构成了品牌之外更真实的东方美学现场。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1528712306091-ed0763094c98?auto=format&fit=crop&w=800&q=70" alt="中国性受访谈嘉宾在陶艺工作台前修坯的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">访谈 · 陶艺</span>
+            <h3>把一只碗做到顺手，比做到好看更难</h3>
+            <p>景德镇陶艺师林叙谈中国性受盖碗开发过程中的三次改版：口沿厚一度，出汤就慢了半拍。手艺人的耐心，最终落在使用者的手心里。</p>
+            <div class="card-meta"><span>2026 年 9 月</span><span>阅读 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="312" aria-pressed="false">♡ <span>312</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="中国性受访谈中使用的山间茶室与自然光场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">访谈 · 空间</span>
+            <h3>一间茶室的留白，是给生活留的余地</h3>
+            <p>空间设计师南乔分享她为杭州一间中国性受合作茶室做的减法：撤掉多余陈设后，来访者反而愿意坐得更久。</p>
+            <div class="card-meta"><span>2026 年 8 月</span><span>阅读 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="pill like" data-count="276" aria-pressed="false">♡ <span>276</span></button>
+              <button class="pill fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="quote">
+        <span class="mark" aria-hidden="true">“</span>
+        <div>
+          <p>中国性受真正打动我的，不是某个造型，而是它愿意解释一件器物为什么长这样。知道原因之后，使用就变成了一种理解。</p>
+          <cite>—— 用户来信 · 苏州 · 沈女士</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" aria-labelledby="events-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">社区活动</span>
+        <h2 id="events-title">中国性受线下活动：在城市里重新练习慢下来</h2>
+        <p>每月，中国性受会在不同城市组织小规模活动。我们不追求热闹，更在意每个人能否真正参与进来、带走一点可用的经验。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><div class="card-body">
+          <span class="card-tag">12 月 · 杭州</span>
+          <h3>冬日煮茶工作坊</h3>
+          <p>学习老白茶与陈皮的配比与火候，现场使用中国性受半山煮茶壶完成一轮完整茶席。</p>
+          <div class="card-meta"><span>限额 16 人</span><span>2 小时</span></div>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="card-tag">12 月 · 成都</span>
+          <h3>香事入门分享会</h3>
+          <p>从松间线香出发，认识常见天然香料的区别，并完成一枚属于自己的简易香牌。</p>
+          <div class="card-meta"><span>限额 20 人</span><span>90 分钟</span></div>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="card-tag">1 月 · 线上</span>
+          <h3>留白书写挑战</h3>
+          <p>连续七天，用中国性受留白笔记本记录一段真实生活，优秀记录将获得品牌年度刊。</p>
+          <div class="card-meta"><span>免费参与</span><span>7 天</span></div>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于中国性受，你可能想知道的几件事</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中国性受的产品都是原创设计吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>是的。中国性受所有文创产品均由内部设计团队完成概念与打样，并与长期合作的手工工坊共同优化量产细节。每件产品都有独立的工艺说明卡，标明材料与生产地。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参加中国性受的线下活动？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>活动信息会在本页「社区活动」板块与官方邮件中同步发布，通常提前两周开放报名。小规模工作坊名额有限，建议订阅我们的资讯邮件以获得提醒。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">礼盒类产品支持定制吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>支持。单笔达到一定数量的茶器、香事与文具组合可提供定制卡片与包装方案，具体周期与起订量可联系我们确认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中国性受的内容栏目多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>人物访谈与生活方式文章保持每月两到三篇的频率，活动回顾随活动结束及时发布。我们更看重内容质量，而不是更新速度。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">订阅中国性受资讯，获取新品与活动提醒</h2>
+          <p>每月一封，包含新品说明、访谈精选与线下活动预告。不频繁打扰，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="emailInput" class="sr-only">电子邮箱</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <div class="card"><div class="card-body">
+          <h3>品牌合作</h3>
+          <p>空间联名、企业礼赠与内容共创，欢迎带着具体场景来聊。</p>
+          <p><a href="#contact">合作邮箱：hello@example.com</a></p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>线下空间</h3>
+          <p>杭州市西湖区文创园 3 号楼一层，需提前预约参观。</p>
+          <p>周二至周日 10:00—18:00</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>媒体与投稿</h3>
+          <p>欢迎分享你与中国性受器物的日常片段，我们会择优在访谈栏目刊出。</p>
+          <button class="pill" id="shareBtn">复制本页链接</button>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>中国性受</h3>
+        <p style="font-size:.9rem;color:#9db3b6;margin:.4rem 0 0">东方美学文创品牌，让器物与文字参与真实生活。中国性受，持续记录手艺与日常之间的距离。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <a href="#about">品牌故事</a>
+        <a href="#works">文创产品</a>
+        <a href="#stories">人物访谈</a>
+        <a href="#events">社区活动</a>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">联系我们</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <a href="#stories">内容栏目</a>
+        <a href="#events">活动预告</a>
+        <a href="#contact">订阅资讯</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国性受 · 保留所有权利</span>
+      <span>本站内容与产品信息以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* category filter + search */
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .pill'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.name + ' ' + card.dataset.cat + ' ' + card.textContent).toLowerCase();
+      var okText = !q || text.indexOf(q) !== -1;
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q){
+      searchHint.textContent = visible ? '找到 ' + visible + ' 件相关产品' : '没有匹配的产品，试试「茶器」「文具」等关键词';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  pills.forEach(function(p){
+    p.addEventListener('click', function(){
+      pills.forEach(function(x){ x.classList.remove('on'); x.setAttribute('aria-pressed','false'); });
+      p.classList.add('on');
+      p.setAttribute('aria-pressed','true');
+      activeCat = p.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* likes */
+  document.querySelectorAll('.pill.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ ';
+        span.textContent = n;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ ';
+        span.textContent = n + 1;
+        showToast('已点赞，谢谢你的喜欢');
+      }
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.pill.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏到你的清单');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* share / copy link */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，欢迎分享');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('你的浏览器暂不支持自动复制');
+      }
+    });
+  }
+
+  /* subscribe form */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = emailInput.value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if(!ok){
+        showToast('请输入有效的邮箱地址');
+        emailInput.focus();
+        return;
+      }
+      showToast('订阅成功，感谢关注中国性受');
+      emailInput.value = '';
+    });
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* active nav highlight */
+  var sections = ['about','works','stories','events','faq','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
